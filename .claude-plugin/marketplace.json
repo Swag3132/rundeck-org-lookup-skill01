@@ -1,0 +1,12 @@
+{
+  "name": "rundeck-org-lookup",
+  "owner": {
+    "name": "Swag3132"
+  },
+  "plugins": [
+    {
+      "name": "rundeck-org-lookup",
+      "source": "./"
+    }
+  ]
+}
