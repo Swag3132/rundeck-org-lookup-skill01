@@ -1,0 +1,5 @@
+{
+  "name": "rundeck-org-lookup",
+  "version": "1.0.0",
+  "description": "UiPath support skill for looking up customer organization and account details via Rundeck"
+}
